@@ -1,0 +1,31 @@
+name: Feature request
+description: Propose a focused source, transform, diagnostic, or observation contract.
+title: "[Feature]: "
+labels: [enhancement, needs-triage]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What concrete integration failure or repeated glue code does this address?
+    validations:
+      required: true
+  - type: textarea
+    id: contract
+    attributes:
+      label: Proposed contract
+      description: Describe inputs, outputs, optional dependencies, timestamps, and copy behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Upstream evidence
+      description: Link to an official device or model interface when applicable.
+  - type: textarea
+    id: testing
+    attributes:
+      label: Hardware-independent test plan
+    validations:
+      required: true
+
