@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+  <title id="title">EmbodiedLens</title>
+  <desc id="desc">One camera API for every Vision-Language-Action stack.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.55" stop-color="#102941"/>
+      <stop offset="1" stop-color="#123b42"/>
+    </linearGradient>
+    <linearGradient id="iris" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#59e1ff"/>
+      <stop offset="1" stop-color="#7cff91"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#a7d8e8" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="420" rx="24" fill="url(#grid)"/>
+  <g opacity=".28" fill="none" stroke="#62dce9">
+    <path d="M0 328C186 273 311 375 487 305S775 192 1200 269"/>
+    <path d="M0 353C191 298 326 399 511 330S807 221 1200 294"/>
+  </g>
+  <g transform="translate(168 210)">
+    <circle r="118" fill="#0a1726" stroke="#b9f7ff" stroke-opacity=".18" stroke-width="2"/>
+    <circle r="92" fill="none" stroke="url(#iris)" stroke-width="12" stroke-dasharray="170 32" filter="url(#glow)"/>
+    <circle r="56" fill="#102f42" stroke="#79f1e0" stroke-width="3"/>
+    <circle r="27" fill="url(#iris)"/>
+    <circle cx="-10" cy="-11" r="7" fill="#efffff" opacity=".9"/>
+    <g fill="#7ff4e1">
+      <circle cx="-115" cy="0" r="5"/><circle cx="115" cy="0" r="5"/>
+      <circle cx="0" cy="-115" r="5"/><circle cx="0" cy="115" r="5"/>
+    </g>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#f2fbff">
+    <text x="350" y="173" font-size="64" font-weight="720" letter-spacing="-2">EmbodiedLens</text>
+    <text x="354" y="222" font-size="25" fill="#a9cbd7">One camera API for every VLA stack.</text>
+    <g transform="translate(354 265)" font-size="15" font-weight="600">
+      <rect width="132" height="38" rx="19" fill="#59e1ff" fill-opacity=".13" stroke="#59e1ff" stroke-opacity=".45"/>
+      <text x="22" y="25" fill="#9cefff">MULTI-CAMERA</text>
+      <rect x="147" width="119" height="38" rx="19" fill="#7cff91" fill-opacity=".12" stroke="#7cff91" stroke-opacity=".4"/>
+      <text x="169" y="25" fill="#aaf7b8">MODEL-READY</text>
+      <rect x="281" width="107" height="38" rx="19" fill="#d4b8ff" fill-opacity=".11" stroke="#d4b8ff" stroke-opacity=".38"/>
+      <text x="303" y="25" fill="#ddc9ff">FAIL-AWARE</text>
+    </g>
+  </g>
+</svg>
+

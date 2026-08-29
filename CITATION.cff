@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If EmbodiedLens supports your research, please cite the software."
+title: "EmbodiedLens: Portable Visual Ingress for Vision-Language-Action Systems"
+type: software
+authors:
+  - family-names: "EmbodiedLens contributors"
+version: 0.1.0
+date-released: 2026-08-29
+url: "https://github.com/Laityperfect7/embodied-lens"
+repository-code: "https://github.com/Laityperfect7/embodied-lens"
+license: MIT
+keywords:
+  - robotics
+  - embodied AI
+  - vision-language-action
+  - computer vision
+
